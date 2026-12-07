@@ -14,6 +14,8 @@ I am a postdoctoral research associate in the Department of Computer Science and
 * Ph.D. in Computer Science, Virginia Tech, 2019-2025
 
 ## News
+- I will serve as a TPC member for DAC 2027.
+- I will serve as a PC member for VehicleSec 2027.
 - Two papers accepted by NeurIPS 2026.
 - One paper accepted by MobiHoc 2026.
 - One paper accepted by USENIX Security 2026.
