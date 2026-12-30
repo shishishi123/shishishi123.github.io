@@ -5,6 +5,9 @@ permalink: /publications/
 author_profile: true
 ---
 
+## 2027
+- Hao Li, Tongyan Hu, Weidi Luo, **Shanghao Shi**, Xiaogeng Liu, Aiden Suh, Yulong Cao, Ning Zhang, William Yoeh, Yevgeniy Vorobeychik, Chaowei Xiao. "AutoRedClaw: Automated Red-Teaming for Claw-Style Agents". International Conference on Learning Representations (**ICLR**), 2027.
+
 ## 2026
 - Chaoyu Zhang, **Shanghao Shi**, Heng Jin, Ning Wang, Thomas Hou, Wenjing Lou. "Aegis: Generative Gradient Masking for Privacy-Preserving Medical Federated Learning". Advances in Neural Information Processing Systems (**NeurIPS**), 2026.
 - Sudip Bhujel, **Shanghao Shi**, Ruiquan Huang, Ning Zhang, Yang Xiao. "Temporal Gradient Inversion for Private Trajectory Reconstruction in Embodied Reinforcement Learning". Advances in Neural Information Processing Systems (**NeurIPS**), 2026.
